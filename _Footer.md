@@ -1,1 +1,1 @@
-Scheme of the workflow implemented in the target-driven, ML-enabled VS platform.
+Scheme of the workflow implemented in the TAME-VS platform.
